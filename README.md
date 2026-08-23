@@ -1,8 +1,3 @@
-Yes bro — I understand what you mean now. You don't want the README to make **only the 14-chatbot project look important**. You want the **entire GitHub profile to showcase your strongest work**, so someone scrolling through it immediately sees that you work across **AI, local LLMs, Flutter, software development, product design, and UI/UX**.
-
-Use this as the **full replacement README**:
-
-````markdown
 # Hi, I'm Riyash Aravind 👋
 
 ### AI & Software Developer · Flutter Developer · UI/UX Designer · Builder
